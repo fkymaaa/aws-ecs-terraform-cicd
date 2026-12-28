@@ -9,6 +9,10 @@
 *.tfstate
 *.tfstate.*
 
+# .tfplan
+tfplan
+*.tfplan
+
 # Crash log files
 crash.log
 crash.*.log
@@ -79,5 +83,5 @@ terraform.rc
 # End of https://www.toptal.com/developers/gitignore/api/terraform
 
 # CodeX
-AGENTS.md
-PLAN.md
+# AGENTS.md
+# PLAN.md
